@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "DEA: DAG Estimation with ABESS"
+message: "If you use this code, please cite the accompanying paper."
+authors:
+  - family-names: Zhang
+    given-names: Jin
+  - family-names: Wang
+    given-names: Xueqin
+  - family-names: Zhang
+    given-names: Hong
+  - family-names: Zhu
+    given-names: Jin
+  - family-names: Zhu
+    given-names: Junxian
+preferred-citation:
+  type: article
+  title: "Estimating Directed Acyclic Graphs via Topological Ordering Search and Prior Knowledge"
+  authors:
+    - family-names: Zhang
+      given-names: Jin
+    - family-names: Wang
+      given-names: Xueqin
+    - family-names: Zhang
+      given-names: Hong
+    - family-names: Zhu
+      given-names: Jin
+    - family-names: Zhu
+      given-names: Junxian
+  journal: "Computational Statistics and Data Analysis"
+  year: 2026
